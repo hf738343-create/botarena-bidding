@@ -7,3 +7,5 @@
 Competition: https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3
 
 Deterministic bidding strategy: bid the lowest valid price (3*size+1) when a valid bid exists, otherwise pass.
+
+[Competition on make.fun](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
